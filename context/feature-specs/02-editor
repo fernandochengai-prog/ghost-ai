@@ -1,0 +1,49 @@
+We need the base Chrome components that frame every editor screen, the top nav bar, and the left side bar shell. These will be reused and extended in every chapter that follows. 
+
+### Editor Navbar
+Create 'components/editor/editor-navbar.tsx'.
+
+Requirements:
+
+ - Left, center, and right sections 
+ - Left section contains the sidebar toggle button. 
+ - Use 'panelleftopen' / 'panelleftclose' icons based on sidebar state. 
+ - Right section stays empty for now. 
+ - Dark background with subtle bottom border 
+
+ 
+
+ ### Project Sidebar
+
+ Create 'components/editor/project-sidebar.tsx'.
+
+ Requirements:
+
+  - Sidebar should float above the editor canvas. 
+  - Opening it should not push page content.
+  - Slides in from the left. 
+  - Accept 'isopen' prop.
+  - Header with 'projects' title plus close button
+  - Shadcn 'tabs':
+    - My projects 
+    - Shared 
+  - both tab show empty placeholder state
+  - Full width 'New Project' button at the bottom with 'plus' icon 
+
+### Dialog Pattern
+
+Use the existing color tokens from 'globals.css' for dialog styling.
+
+Support:
+ 
+ - Title 
+ - Description
+ - Footer Actions
+
+ Do not build the actual dialogs yet. 
+
+### Check when done
+ 
+ - New components compile with TypeScript errors. 
+ - No lint errors
+ - Dialog pattern is ready for future use. 
